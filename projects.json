@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Nova AI",
+    "category": "ai",
+    "desc": "Generative AI for code.",
+    "tech": "Python · PyTorch"
+  },
+  {
+    "id": 2,
+    "title": "WebForge",
+    "category": "web",
+    "desc": "Full-stack framework.",
+    "tech": "React · Node.js"
+  }
+]

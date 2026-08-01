@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "PALSU AI v2.0",
+    "category": "AI",
+    "date": "2026-08-01",
+    "desc": "Neural engine upgrade, 40% faster inference.",
+    "version": "2.0.0",
+    "badge": "NEW"
+  },
+  {
+    "id": 2,
+    "title": "WebStudio Pro 1.5",
+    "category": "Web",
+    "date": "2026-07-28",
+    "desc": "Drag-drop builder with Tailwind, dark mode.",
+    "version": "1.5.0",
+    "badge": "NEW"
+  }
+]
